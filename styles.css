@@ -24,6 +24,45 @@ html, body {
     padding: 50px; /*space between each container*/
 }
 
+/* Styling for the weather dashboard 
+---------------------------------*/
+
+#weather-display{
+    background: rgb(126, 133, 196);
+    color: rgb(19, 1, 1);
+    text-decoration: bold;
+    padding: 15px;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px;
+    text-align: center;
+    transition: transform 0 .2s ease, box-shadow 0.2s ease;
+
+}
+
+
+/* layout of the cards for each day on the dashboard
+---------------------------------*/
+
+#forecastCard {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    padding: 10px;
+}
+
+
+/* Styling for the data inside each card
+---------------------------------*/
+
+#forecastCard article {
+    background: rgb(126, 133, 240);
+    padding: 10px;
+    border-radius: 30px;
+    box-shadow: 0 20px 10px;
+    text-align: center;
+    transition: transform 0 .2s ease, box-shadow 0.2s ease;
+}
+
 /* Subcribe box layout
 ---------------------------------*/
 .subscribe-box {
@@ -45,29 +84,3 @@ footer {
     font-size: 1.5rem;
   }
 }
-
-#weather-display{
-    background: rgb(241, 241, 241);
-    padding: 15px;
-    border-radius: 30px;
-    box-shadow: 0 4px 10px;
-    text-align: left;
-    transition: transform 0 .2s ease, box-shadow 0.2s ease;
-
-}
-#forecastCard {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 20px;
-    padding: 20px;
-}
-
-#forecastCard article {
-    background: rgb(255, 0, 0);
-    padding: 15px;
-    border-radius: 30px;
-    box-shadow: 0 4px 10px;
-    text-align: center;
-    transition: transform 0 .2s ease, box-shadow 0.2s ease;
-}
-
