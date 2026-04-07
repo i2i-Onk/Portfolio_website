@@ -1,0 +1,73 @@
+/* Rules for the entire page
+---------------------------------*/
+html, body {
+    background: #000;
+    color: #cdcdcd;
+}
+
+/* Hero section background and text color
+----------------------------------*/
+.hero-custom {
+  background: 
+    linear-gradient(45deg, rgba(30, 60, 114,0.9)), /*Linear gradient improves the readability of the text over the background image*/
+    url('HeroBG.png'); /*image*/
+  background-size: cover; /* covers section */
+  background-position: center; 
+  color: white; /*text color*/
+  padding: 100px; /*space above and below the content befor the border*/
+}
+
+/* Rules for the body of the page
+---------------------------------*/
+
+.container {
+    padding: 50px; /*space between each container*/
+}
+
+/* Subcribe box layout
+---------------------------------*/
+.subscribe-box {
+    max-width: 200px; /* max width of the input box*/
+}
+
+/* footer
+----------------------------*/
+
+footer {
+ background: rgb(251, 251, 251);
+ color:#000;
+}
+
+/* RESPONSIVENESS
+----------------------------*/
+@media (max-width: 700px){
+  * {
+    font-size: 1.5rem;
+  }
+}
+
+#weather-display{
+    background: rgb(241, 241, 241);
+    padding: 15px;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px;
+    text-align: left;
+    transition: transform 0 .2s ease, box-shadow 0.2s ease;
+
+}
+#forecastCard {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+#forecastCard article {
+    background: rgb(255, 0, 0);
+    padding: 15px;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px;
+    text-align: center;
+    transition: transform 0 .2s ease, box-shadow 0.2s ease;
+}
+
